@@ -17,9 +17,9 @@ AI会議フォローアップエージェントのポートフォリオ用画像
 | Captured at | `2026-08-26 19:51:12 +09:00` |
 | Operator | `Codex / shunsoco-stack` |
 | Capture status | PASS — 5/5 |
-| GitHub image verification | PENDING — 0/5 |
+| GitHub image verification | PASS — 5/5 |
 
-Placeholderは撮影・検証後の実測値だけで置換します。異なるdeploymentから取得した画像を混在させません。
+撮影・検証結果は実測値です。異なるdeploymentから取得した画像を混在させていません。
 
 ## Capture Environment
 
@@ -106,22 +106,22 @@ npm run capture:production -- https://ai-meeting-follow-up-agent.vercel.app
 
 ## GitHub Verification
 
-Public GitHubへREADMEとPNG 5枚をpushした後に実行します。
+Public GitHubのREADMEとPNG 5枚を対象に実行しました。
 
 ~~~bash
-npm run verify:github -- https://github.com/<owner>/ai-meeting-follow-up-agent --ref main
+npm run verify:github -- https://github.com/shunsoco-stack/ai-meeting-follow-up-agent --ref main
 ~~~
 
 | Check | Status |
 | --- | --- |
-| Public Repository HTTP 2xx | PENDING |
-| README title | PENDING |
-| Relative image paths 5/5 | PENDING |
-| Non-empty Alt text 5/5 | PENDING |
-| Raw PNG Content-Type | PENDING |
-| PNG dimensions / bytes / SHA-256 | PENDING |
-| GitHub Rendered README references | PENDING |
-| Browser image load 5/5 | PENDING |
+| Public Repository HTTP 2xx | PASS |
+| README title | PASS |
+| Relative image paths 5/5 | PASS |
+| Non-empty Alt text 5/5 | PASS |
+| Raw PNG Content-Type | PASS |
+| PNG dimensions / bytes / SHA-256 | PASS |
+| GitHub Rendered README references | PASS |
+| Browser image load 5/5 | PASS |
 
 ## Replacement Policy
 

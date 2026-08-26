@@ -2,7 +2,7 @@
 
 対象: **AI会議フォローアップエージェント**
 
-Local実装、Vercel Production、Screenshot、Public GitHubを分離して記録するRelease台帳です。確認前の項目は `PENDING` のまま残し、実測値だけを記入します。
+Local実装、Vercel Production、Screenshot、Public GitHubを分離して実測値を記録したRelease台帳です。
 
 ## Release Record
 
@@ -16,14 +16,14 @@ Local実装、Vercel Production、Screenshot、Public GitHubを分離して記�
 | Deployment ID | `dpl_7A6Vn21DDZkMr8mHGn7eGJ1Y3dRc` |
 | Deployment created | `2026-08-26 19:50:33 +09:00` |
 | Deployed source commit | `de819d68b1e2ac3a66e1c18dd412654a4265ceef` |
-| GitHub URL | `https://github.com/<owner>/ai-meeting-follow-up-agent` |
+| GitHub URL | `https://github.com/shunsoco-stack/ai-meeting-follow-up-agent` |
 | Local quality gate | PASS |
 | Secret scan | PASS — Workspace 0 / Git history 0 |
 | Production smoke | PASS |
 | Responsive QA | PASS — 5/5 views at 390×844 |
 | Screenshot capture | PASS — 5/5 |
-| GitHub public release | PENDING |
-| GitHub README images | PENDING — 0/5 |
+| GitHub public release | PASS — Public / `main` |
+| GitHub README images | PASS — 5/5 |
 | QA operator | `Codex / shunsoco-stack` |
 
 ## 1. Local Quality Gate
@@ -42,7 +42,7 @@ npm run secret:scan
 | Vitest | 全test PASS | PASS — 10/10 |
 | Next.js Production build | PASS | PASS — Next.js 16.3.3 |
 | Workspace Secret Scan | 0 findings | PASS — 40 text files / 0 findings |
-| Git history Secret Scan | 0 findings、または独立Repository作成前として明示 | PASS — 2 commits / 0 findings |
+| Git history Secret Scan | 0 findings、または独立Repository作成前として明示 | PASS — 4 commits / 0 findings |
 
 ## 2. Domain Rule Acceptance
 
@@ -223,22 +223,22 @@ Recorded result: **PASS — 5/5**
 
 ## 11. Public GitHub / README Images
 
-Public Repositoryへpushした後、main branchを対象に実行します。
+Public Repositoryのmain branchを対象に実行しました。
 
 ~~~bash
-npm run verify:github -- https://github.com/<owner>/ai-meeting-follow-up-agent --ref main
+npm run verify:github -- https://github.com/shunsoco-stack/ai-meeting-follow-up-agent --ref main
 ~~~
 
-- [ ] RepositoryがPublic
-- [ ] README titleが正しい
-- [ ] READMEへ指定5画像を相対pathで埋め込んでいる
-- [ ] 5画像のAlt textが空ではない
-- [ ] Raw PNGが`image/png`を返す
-- [ ] Raw PNGの寸法、容量、SHA-256を確認
-- [ ] GitHub Rendered READMEに5画像の参照がある
-- [ ] 実Browserで5画像がすべてloadする
+- [x] RepositoryがPublic
+- [x] README titleが正しい
+- [x] READMEへ指定5画像を相対pathで埋め込んでいる
+- [x] 5画像のAlt textが空ではない
+- [x] Raw PNGが`image/png`を返す
+- [x] Raw PNGの寸法、容量、SHA-256を確認
+- [x] GitHub Rendered READMEに5画像の参照がある
+- [x] 実Browserで5画像がすべてloadする
 
-Recorded result: **PENDING — 0/5**
+Recorded result: **PASS — Public HTTP 2xx / README reference 5/5 / Raw PNG 5/5 / Browser load 5/5**
 
 ## 12. Release Completion
 
@@ -249,8 +249,8 @@ Recorded result: **PENDING — 0/5**
 5. [x] 同一Productionから5画像を取得
 6. [x] 5画像を目視確認
 7. [x] README、QA、Screenshot台帳、Portfolio Promptを更新
-8. [ ] Public GitHubへpush
-9. [ ] GitHub UIでREADME画像5枚のloadを確認
-10. [ ] URL、Deployment ID、commit、日時、hashを実測値へ置換
+8. [x] Public GitHubへpush
+9. [x] GitHub UIでREADME画像5枚のloadを確認
+10. [x] URL、Deployment ID、commit、日時、hashを実測値へ置換
 
-全項目を実測値で記録するまでRelease完了とは扱いません。
+全項目を実測値で記録し、Release Gateを完了しました。

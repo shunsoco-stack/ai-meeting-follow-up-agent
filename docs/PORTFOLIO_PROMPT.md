@@ -12,12 +12,12 @@
 
 - Production URL: **https://ai-meeting-follow-up-agent.vercel.app**
 - Immutable Vercel deployment URL: **https://ai-meeting-follow-up-agent-etiqkdrl1-shunsoco-stacks-projects.vercel.app**
-- GitHub URL: **公開完了後に記入**
+- GitHub URL: **https://github.com/shunsoco-stack/ai-meeting-follow-up-agent**
 - Deployed source commit: **de819d68b1e2ac3a66e1c18dd412654a4265ceef**
 - Production QA status: **PASS — smoke / security / responsive 5 views / screenshot 5枚 / runtime error 0**
-- GitHub README image status: **[ここに記入]**
+- GitHub README image status: **PASS — 相対path 5/5、Raw PNG 5/5、Rendered README 5/5、実Browser load 5/5**
 
-未記入または未検証のURLを推測で作らないでください。Production、Public GitHub、Screenshotの確認が終わっていない場合は「検証済み」と書かないでください。
+上記URLと検証結果をRelease Sourceとして使用し、別のURLへ置換しないでください。
 
 ## Product Identity
 
@@ -78,8 +78,8 @@ Card thumbnailには `docs/screenshots/04-follow-up-dashboard.png` を使用し�
 - Heading: 会議を、実行に変える。
 - Subheading: 議事録を作って終わりにしない。決定とActionを根拠付きで追跡し、次の会議までつなげます。
 - Supporting line: 要約は入力。価値は会議後。
-- Primary CTA: アプリを試す ↗ → **[Production URLを記入]**
-- Secondary CTA: GitHubを見る → **[GitHub URLを記入]**
+- Primary CTA: アプリを試す ↗ → **https://ai-meeting-follow-up-agent.vercel.app**
+- Secondary CTA: GitHubを見る → **https://github.com/shunsoco-stack/ai-meeting-follow-up-agent**
 
 Primary CTAはDetailを開いた直後に見える位置へ置いてください。外部Linkは既存サイトの安全なLink componentと `rel` 方針へ合わせます。
 

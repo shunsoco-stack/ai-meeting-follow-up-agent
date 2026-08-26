@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | Vercel Production | [ai-meeting-follow-up-agent.vercel.app](https://ai-meeting-follow-up-agent.vercel.app) | READY / Production |
 | Immutable deployment | [ai-meeting-follow-up-agent-etiqkdrl1-shunsoco-stacks-projects.vercel.app](https://ai-meeting-follow-up-agent-etiqkdrl1-shunsoco-stacks-projects.vercel.app) | `dpl_7A6Vn21DDZkMr8mHGn7eGJ1Y3dRc` |
-| Public GitHub | `https://github.com/<owner>/ai-meeting-follow-up-agent` | 公開後に記入 |
+| Public GitHub | [github.com/shunsoco-stack/ai-meeting-follow-up-agent](https://github.com/shunsoco-stack/ai-meeting-follow-up-agent) | Public / README画像 5/5 PASS |
 
 公開結果、Screenshot、GitHub UI確認は [docs/QA.md](docs/QA.md) に、撮影条件と画像台帳は [docs/screenshots/README.md](docs/screenshots/README.md) に記録します。未確認の項目をPASSとは表記しません。
 
@@ -306,7 +306,7 @@ Action:
 
 ![自動送信しないReminder Draftと次回会議Agenda Draftの確認画面](docs/screenshots/05-reminder-next-agenda.png)
 
-5枚は同一Vercel Production deploymentから取得し、GitHubのRendered READMEで表示確認してからRelease完了とします。
+5枚は同一Vercel Production deploymentから取得し、GitHubのRendered READMEと実ブラウザで5/5の表示を確認済みです。
 
 ## Human-in-the-loop Guardrails
 
@@ -445,10 +445,10 @@ npm run verify:responsive -- https://ai-meeting-follow-up-agent.vercel.app
 npm run capture:production -- https://ai-meeting-follow-up-agent.vercel.app
 
 # Public GitHubへpush後
-npm run verify:github -- https://github.com/<owner>/ai-meeting-follow-up-agent --ref main
+npm run verify:github -- https://github.com/shunsoco-stack/ai-meeting-follow-up-agent --ref main
 ~~~
 
-Vercel、GitHub、Screenshotの実測結果は [docs/QA.md](docs/QA.md) のPlaceholderを置換して記録します。
+Vercel、GitHub、Screenshotの実測結果は [docs/QA.md](docs/QA.md) に記録しています。
 
 ## Security / Privacy
 
