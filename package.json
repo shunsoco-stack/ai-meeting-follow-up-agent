@@ -1,0 +1,44 @@
+{
+  "name": "ai-meeting-follow-up-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "会議後の決定事項・Action Item・担当・期限を根拠付きで追跡し、遅延検知、フォロー、次回Agendaまで支援するAIエージェント",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "verify": "npm run lint && npm run typecheck && npm run test && npm run build",
+    "verify:production": "node scripts/verify-production.mjs",
+    "verify:responsive": "node scripts/verify-responsive.mjs",
+    "capture:production": "node scripts/capture-production.mjs",
+    "verify:github": "node scripts/verify-github-readme.mjs",
+    "secret:scan": "node scripts/secret-scan.mjs"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "lucide-react": "^1.28.0",
+    "next": "^16.3.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^7.0.0",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.3",
+    "@types/node": "^26.1.2",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.3.0",
+    "jsdom": "^30.0.1",
+    "playwright": "^1.62.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.10"
+  }
+}
